@@ -2,6 +2,7 @@
     font-family: "Roboto", sans-serif;
     color: #FFFFFF;
     background-color: #080B12;
+    font-size: large;
 }
 
 body{
@@ -16,6 +17,11 @@ body{
     align-items: center;
     padding-right: 30px;
 
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
 }
 
 .logo{
@@ -69,7 +75,107 @@ ul{
 a{
     text-decoration: none;
     color: 	#FFFFFF;
-    font-size: larger;
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 25px;
+}
+
+.info_cards{
+    margin-top: 50px;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+
+}
+
+.info_cards img{
+    border-radius: 15px;
+}
+.card{
+    width: 400px;
+    
+}
+
+figure{
+    width: 700px;
+    align-self: center;
+    background-color: #101827;
+}
+figure blockquote p{
     font-size: 30px;
+    font-family: 'Space Grotesk', sans-serif;
+    background-color: #101827;
+}
+figure blockquote{
+    background-color: #101827;
+
+}
+figure figcaption cite{
+    margin-left: auto;
+    background-color: #101827;
+    font-size: larger;
+
+}
+figure figcaption{
+    background-color: #101827;
+
+}
+.testimonial{
+    background-color: #101827;
+    display: flex;
+    flex-direction: column;
+    /* width: 100vw; */
+
+}
+
+.cta{
+    width: 900px;
+    align-self: center;
+    border-radius: 15px;
+    background-color: rgb(0, 115, 255);
+    display: flex;
+    margin: 40px;
+    padding:  30px 60px;
+    /* padding-top: 20px; */
+    justify-content: center;
+
+}
+.cta .cta-text{
+    background-color: rgb(0, 115, 255);
+    width: 550px;
+    margin-right: auto;
+
+}
+.cta .cta-text h1{
+    background-color: rgb(0, 115, 255);
+    font-size: xx-large;
+}
+.cta .cta-text p{
+    background-color: rgb(0, 115, 255);
+    font-size: larger;
+}
+
+
+.cta .sign_up_button{
+    background-color: rgb(0, 115, 255);
+    border: 2px solid white;              /* Removes default 3D border */
+    border-radius: 8px;        /* Rounds the corners */
+    padding: 10px 20px;        /* Adds inner spacing */
+    font-family: 'Roboto', sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+    cursor: pointer; 
+    margin: auto 20px;
+    align-self: baseline;          /* Shows hand pointer on hover */
+}
+
+.footer{
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    display: flex;
+}
+.footer p{
+ color: #FFFFFF;
+ font-size: larger;
 }
